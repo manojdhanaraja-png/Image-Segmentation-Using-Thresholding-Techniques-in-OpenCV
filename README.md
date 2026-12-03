@@ -59,9 +59,9 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 
 ## Developed By
 
-**Name:** ____________________________
+Name: Manoj R
 
-**Register No:** ______________________
+Register No: 212225040225
 
 ## Output
 
